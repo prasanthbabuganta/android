@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Indriod Settings</string>
+
+    <!-- Categories -->
+    <string name="category_interface">Interface</string>
+    <string name="category_system">System</string>
+    <string name="category_privacy">Privacy &amp; Security</string>
+
+    <!-- Interface -->
+    <string name="status_bar_title">Status bar</string>
+    <string name="status_bar_summary">Customize status bar</string>
+    <string name="quick_settings_title">Quick settings</string>
+    <string name="quick_settings_summary">Customize QS panel</string>
+    <string name="navigation_title">Navigation</string>
+    <string name="navigation_summary">Buttons and gestures</string>
+
+    <!-- System -->
+    <string name="performance_title">Performance</string>
+    <string name="performance_summary">Performance settings</string>
+    <string name="battery_title">Battery</string>
+    <string name="battery_summary">Battery optimization</string>
+
+    <!-- Privacy -->
+    <string name="privacy_guard_title">Privacy Guard</string>
+    <string name="privacy_guard_summary">Monitor app permissions</string>
+
+    <!-- About -->
+    <string name="about_title">About Indriod OS</string>
+    <string name="about_summary">Version and info</string>
+    <string name="version_title">Indriod version</string>
+    <string name="build_date_title">Build date</string>
+</resources>

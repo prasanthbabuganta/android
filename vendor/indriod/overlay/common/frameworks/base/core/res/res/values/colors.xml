@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Indriod OS Color Overlays -->
+<resources>
+
+    <!-- Indriod Brand Colors -->
+    <color name="indriod_blue">#1976D2</color>
+    <color name="indriod_blue_dark">#0D47A1</color>
+    <color name="indriod_blue_light">#2196F3</color>
+    <color name="indriod_orange">#FF6F00</color>
+    <color name="indriod_orange_dark">#E65100</color>
+    <color name="indriod_orange_light">#FF9800</color>
+
+    <!-- System accent color -->
+    <color name="system_accent1_500">#1976D2</color>
+    <color name="system_accent1_600">#0D47A1</color>
+    <color name="system_accent1_700">#01579B</color>
+
+    <!-- Primary brand color for Settings -->
+    <color name="settings_primary_color">#1976D2</color>
+
+    <!-- Status bar colors -->
+    <color name="system_bar_background_semi_transparent">#66000000</color>
+    <color name="system_notification_accent_color">#1976D2</color>
+
+    <!-- Quick Settings colors -->
+    <color name="quick_settings_background_color">#FF263238</color>
+    <color name="qs_tile_background_active">#1976D2</color>
+    <color name="qs_tile_background_inactive">#37FFFFFF</color>
+
+    <!-- Navigation bar color -->
+    <color name="navigation_bar_background">#FF000000</color>
+    <color name="navigation_bar_background_dark">#FF000000</color>
+
+    <!-- Lock screen colors -->
+    <color name="lock_screen_background">#FF000000</color>
+
+    <!-- Material colors override -->
+    <color name="material_deep_teal_500">#1976D2</color>
+    <color name="material_blue_grey_900">#0D1B2A</color>
+
+    <!-- Notification colors -->
+    <color name="notification_primary_text_color">#FFFFFFFF</color>
+    <color name="notification_secondary_text_color">#FFB0BEC5</color>
+
+    <!-- System UI colors -->
+    <color name="system_primary_color">#1976D2</color>
+    <color name="system_secondary_color">#FF6F00</color>
+    <color name="system_error_color">#F44336</color>
+
+</resources>

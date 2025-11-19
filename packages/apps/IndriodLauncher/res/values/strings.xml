@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Indriod Launcher</string>
+    <string name="settings_title">Launcher Settings</string>
+    <string name="wallpaper_title">Wallpaper</string>
+    <string name="widgets_title">Widgets</string>
+    <string name="settings_button">Settings</string>
+    <string name="all_apps_button">All Apps</string>
+    <string name="search_hint">Search apps, contacts...</string>
+</resources>

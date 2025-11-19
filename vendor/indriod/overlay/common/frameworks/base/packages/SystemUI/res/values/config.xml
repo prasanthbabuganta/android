@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Indriod OS SystemUI Configuration Overlays -->
+<resources>
+
+    <!-- Whether to show battery percentage in QS header -->
+    <bool name="config_showBatteryPercentageQS">true</bool>
+
+    <!-- Max visible notification icons -->
+    <integer name="config_maxVisibleNotificationIcons">5</integer>
+    <integer name="config_maxVisibleNotificationIconsOnLock">7</integer>
+
+    <!-- Whether to allow lockscreen media artwork -->
+    <bool name="config_enableLockScreenMediaArtwork">true</bool>
+
+    <!-- Control whether status bar should distinguish HSPA data icon from UMTS data icon on devices -->
+    <bool name="config_hspa_data_distinguishable">true</bool>
+
+    <!-- Show network traffic monitor in status bar -->
+    <bool name="config_statusBarShowNetworkTraffic">false</bool>
+
+    <!-- Screenshot editing default activity -->
+    <string name="config_screenshotEditor">com.indriod.gallery/com.indriod.gallery.editor.EditActivity</string>
+
+    <!-- Smart replies in notifications: Whether to disable the feature unless the app targets P -->
+    <bool name="config_smart_replies_in_notifications_requires_targeting_p">false</bool>
+
+    <!-- Whether to show the lockscreen user switcher by default -->
+    <bool name="config_show_user_switcher_by_default">true</bool>
+
+    <!-- Doze: check proximity sensor before pulsing? -->
+    <bool name="doze_proximity_check_before_pulse">true</bool>
+
+    <!-- Doze: whether to use the brightness sensor to adjust brightness -->
+    <bool name="doze_brightness_sensor_type">true</bool>
+
+    <!-- Show notification count in status bar -->
+    <bool name="config_showNotificationCount">true</bool>
+
+    <!-- Whether to enable the network traffic monitor on QS footer -->
+    <bool name="config_showNetworkTrafficOnQSFooter">true</bool>
+
+    <!-- FPS info overlay -->
+    <bool name="config_showFpsInfo">false</bool>
+
+    <!-- Whether to use rounded corners -->
+    <bool name="config_roundedCornerEnabled">true</bool>
+
+    <!-- Radius of the software rounded corners -->
+    <dimen name="rounded_corner_radius">28dp</dimen>
+    <dimen name="rounded_corner_radius_top">28dp</dimen>
+    <dimen name="rounded_corner_radius_bottom">28dp</dimen>
+
+    <!-- Clock position -->
+    <integer name="quick_qs_panel_max_columns">4</integer>
+
+</resources>

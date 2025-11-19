@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Indriod OS Local Manifest -->
+<manifest>
+
+  <!-- Indriod vendor repository -->
+  <project path="vendor/indriod"
+           name="indriod-vendor"
+           remote="github"
+           revision="main" />
+
+  <!-- Indriod device configurations -->
+  <project path="device/indriod/generic"
+           name="indriod-device-generic"
+           remote="github"
+           revision="main" />
+
+  <!-- Indriod custom apps -->
+  <project path="packages/apps/IndriodLauncher"
+           name="indriod-launcher"
+           remote="github"
+           revision="main" />
+
+  <project path="packages/apps/IndriodSettings"
+           name="indriod-settings"
+           remote="github"
+           revision="main" />
+
+  <!-- Remove AOSP apps we're replacing -->
+  <remove-project name="platform/packages/apps/Launcher3" />
+  <remove-project name="platform/packages/apps/Launcher3QuickStep" />
+
+</manifest>

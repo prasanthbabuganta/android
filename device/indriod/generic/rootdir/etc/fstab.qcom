@@ -1,0 +1,19 @@
+# Indriod OS fstab file
+# <device>                                <mount_point>  <type>  <mount_flags>                     <fs_mgr_flags>
+
+/dev/block/bootdevice/by-name/system      /system        ext4    ro,barrier=1                      wait,avb=vbmeta,logical,first_stage_mount
+/dev/block/bootdevice/by-name/vendor      /vendor        ext4    ro,barrier=1                      wait,avb,logical,first_stage_mount
+/dev/block/bootdevice/by-name/product     /product       ext4    ro,barrier=1                      wait,avb,logical,first_stage_mount
+/dev/block/bootdevice/by-name/userdata    /data          ext4    noatime,nosuid,nodev,barrier=1    wait,check,fileencryption=ice,keydirectory=/metadata/vold/metadata_encryption,quota
+/dev/block/bootdevice/by-name/cache       /cache         ext4    noatime,nosuid,nodev,barrier=1    wait,check
+/dev/block/bootdevice/by-name/persist     /persist       ext4    noatime,nosuid,nodev,barrier=1    wait
+/dev/block/bootdevice/by-name/boot        /boot          emmc    defaults                          recoveryonly
+/dev/block/bootdevice/by-name/recovery    /recovery      emmc    defaults                          recoveryonly
+/dev/block/bootdevice/by-name/misc        /misc          emmc    defaults                          defaults
+/dev/block/bootdevice/by-name/metadata    /metadata      ext4    noatime,nosuid,nodev,discard      wait,formattable,first_stage_mount
+
+# SD Card
+/devices/platform/soc/*.sdhci/mmc_host*   auto           auto    defaults                          voldmanaged=sdcard1:auto
+
+# USB OTG
+/devices/platform/soc/*.usb/*.dwc3*       auto           auto    defaults                          voldmanaged=usb:auto

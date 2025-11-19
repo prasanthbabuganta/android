@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Indriod OS Settings String Overlays -->
+<resources>
+
+    <!-- App title shown in Settings -->
+    <string name="settings_label">Indriod Settings</string>
+
+    <!-- About phone screen, Indriod version -->
+    <string name="indriod_version">Indriod version</string>
+    <string name="indriod_version_default">Unknown</string>
+
+    <!-- Build date -->
+    <string name="build_date">Build date</string>
+    <string name="build_date_default">Unknown</string>
+
+    <!-- Device maintainer -->
+    <string name="device_maintainer">Device maintainer</string>
+    <string name="device_maintainer_default">Not maintained</string>
+
+    <!-- Indriod Settings categories -->
+    <string name="indriod_settings_title">Indriod Settings</string>
+    <string name="indriod_settings_summary">Features and customization</string>
+
+    <!-- Status bar -->
+    <string name="status_bar_title">Status bar</string>
+    <string name="status_bar_summary">Customize status bar appearance</string>
+
+    <!-- Quick settings -->
+    <string name="quick_settings_title">Quick settings</string>
+    <string name="quick_settings_summary">Customize QS panel</string>
+
+    <!-- Navigation -->
+    <string name="navigation_title">Navigation</string>
+    <string name="navigation_summary">Buttons and gestures</string>
+
+    <!-- Lock screen -->
+    <string name="lock_screen_title">Lock screen</string>
+    <string name="lock_screen_summary">Customize lock screen</string>
+
+    <!-- Notifications -->
+    <string name="notifications_title">Notifications</string>
+    <string name="notifications_summary">Notification settings</string>
+
+    <!-- Battery -->
+    <string name="battery_title">Battery</string>
+    <string name="battery_summary">Battery saver and optimization</string>
+
+    <!-- Performance -->
+    <string name="performance_title">Performance</string>
+    <string name="performance_summary">Device performance settings</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">Privacy</string>
+    <string name="privacy_summary">Privacy Guard and permissions</string>
+
+    <!-- Updates -->
+    <string name="system_update_title">System updates</string>
+    <string name="system_update_summary">Check for Indriod OS updates</string>
+
+    <!-- About -->
+    <string name="about_title">About Indriod OS</string>
+    <string name="about_summary">Version and build info</string>
+
+</resources>

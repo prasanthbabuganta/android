@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Indriod OS System Configuration Overlays -->
+<resources>
+
+    <!-- Package name for default network scorer app; overridden by product overlays. -->
+    <string name="config_defaultNetworkScorerPackageName">com.indriod.networkrecommendation</string>
+
+    <!-- Component name for default assistant on this device -->
+    <string name="config_defaultAssistant">com.indriod.assistant</string>
+
+    <!-- Component name for default browser on this device -->
+    <string name="config_defaultBrowser">com.indriod.browser</string>
+
+    <!-- Default network scorer package -->
+    <string name="config_defaultNetworkRecommendationProviderPackage">com.indriod.networkrecommendation</string>
+
+    <!-- Package name for default gallery -->
+    <string name="config_defaultGallery">com.indriod.gallery</string>
+
+    <!-- Default SMS application -->
+    <string name="config_defaultSms">com.indriod.messaging</string>
+
+    <!-- Default dialer application -->
+    <string name="config_defaultDialer">com.indriod.dialer</string>
+
+    <!-- Whether the device supports quick settings and its associated APIs -->
+    <bool name="config_useRoundIcon">true</bool>
+
+    <!-- Whether to show battery percentage in status bar -->
+    <bool name="config_battery_percentage_setting_available">true</bool>
+
+    <!-- Control whether Night display is available -->
+    <bool name="config_nightDisplayAvailable">true</bool>
+
+    <!-- Whether device supports double tap to wake -->
+    <bool name="config_supportDoubleTapWake">true</bool>
+
+    <!-- Show notification LED by default -->
+    <bool name="config_intrusiveNotificationLed">true</bool>
+
+    <!-- Enable freeform window management -->
+    <bool name="config_freeformWindowManagement">true</bool>
+
+    <!-- Whether this device is voice-capable -->
+    <bool name="config_voice_capable">true</bool>
+
+    <!-- Whether this device supports SMS -->
+    <bool name="config_sms_capable">true</bool>
+
+    <!-- Screen brightness used to dim the screen while dozing in a very low power state.
+         May be less than the minimum allowed brightness setting
+         that can be set by the user. -->
+    <integer name="config_screenBrightnessDoze">17</integer>
+
+    <!-- Default screen brightness setting.
+         Must be in the range specified by minimum and maximum. -->
+    <integer name="config_screenBrightnessSettingDefault">102</integer>
+
+    <!-- Maximum number of supported users -->
+    <integer name="config_multiuserMaximumUsers">4</integer>
+
+    <!-- Whether UI for multi user should be shown -->
+    <bool name="config_enableMultiUserUI">true</bool>
+
+    <!-- Control the default night mode to use when there is no other mode override set.
+         One of the following values (see UiModeManager.java):
+             0 - MODE_NIGHT_AUTO
+             1 - MODE_NIGHT_NO
+             2 - MODE_NIGHT_YES
+    -->
+    <integer name="config_defaultNightMode">0</integer>
+
+    <!-- Whether to enable network location overlay which allows network
+         location provider to be replaced by an app at run-time. When disabled,
+         only the config_networkLocationProviderPackageName package will be
+         searched for network location provider, otherwise packages whose
+         signature matches the signatures of config_locationProviderPackageNames
+         will be searched, and the service with the highest version number will
+         be picked. Anyone who wants to disable the overlay mechanism can set it
+         to false.
+         -->
+    <bool name="config_enableNetworkLocationOverlay" translatable="false">false</bool>
+
+    <!-- Whether to enable fused location provider overlay which allows fused
+         location provider to be replaced by an app at run-time. When disabled,
+         only the config_fusedLocationProviderPackageName package will be
+         searched for fused location provider, otherwise packages whose
+         signature matches the signatures of config_locationProviderPackageNames
+         will be searched, and the service with the highest version number will
+         be picked. Anyone who wants to disable the overlay mechanism can set it
+         to false.
+         -->
+    <bool name="config_enableFusedLocationOverlay" translatable="false">false</bool>
+
+</resources>

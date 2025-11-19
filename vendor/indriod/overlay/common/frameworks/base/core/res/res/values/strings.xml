@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Indriod OS String Overlays -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+
+    <!-- Indriod OS branding -->
+    <string name="android_system_label">Indriod OS</string>
+
+    <!-- Default device name when name isn't set -->
+    <string name="android_upgrading_title">Indriod OS is upgrading\u2026</string>
+    <string name="android_start_title">Indriod OS is starting\u2026</string>
+
+    <!-- Title for notification channel that alerts the user that their device is running low on storage space -->
+    <string name="low_internal_storage_view_title">Indriod OS storage is running out</string>
+
+    <!-- Notification title when data usage is reaching limit [CHAR LIMIT=32] -->
+    <string name="data_usage_warning_title">Indriod OS Data Warning</string>
+
+    <!-- Notification title when data usage is limited [CHAR LIMIT=32] -->
+    <string name="data_usage_limit_notification_title">Indriod OS Data Limit</string>
+
+    <!-- Title of an application permission that allows access to mobile network -->
+    <string name="permgrouplab_network">Indriod Network Access</string>
+
+    <!-- Lock screen weather -->
+    <string name="lockscreen_weather_enabled">Show weather on lock screen</string>
+
+    <!-- Privacy Guard notification -->
+    <string name="privacy_guard_dialog_title">Indriod Privacy Guard</string>
+    <string name="privacy_guard_dialog_summary">This app is monitored by Privacy Guard</string>
+
+    <!-- System update notification -->
+    <string name="system_update_notification_title">Indriod OS Update Available</string>
+    <string name="system_update_notification_summary">Tap to download and install</string>
+
+    <!-- About phone -->
+    <string name="indriod_version">Indriod Version</string>
+    <string name="indriod_version_default">Unknown</string>
+    <string name="build_date">Build Date</string>
+
+    <!-- Battery stats -->
+    <string name="battery_stats_title">Indriod Battery Statistics</string>
+
+    <!-- Network traffic -->
+    <string name="network_traffic_settings_title">Network Traffic Monitor</string>
+    <string name="network_traffic_settings_summary">Show network speed in status bar</string>
+
+    <!-- Quick settings -->
+    <string name="quick_settings_indriod_header">Indriod Quick Settings</string>
+
+    <!-- Navigation bar -->
+    <string name="navigation_bar_menu_title">Navigation Style</string>
+    <string name="navigation_bar_menu_summary">Choose between buttons or gestures</string>
+
+    <!-- Screen off gesture -->
+    <string name="screen_off_gesture_title">Indriod Gestures</string>
+    <string name="screen_off_gesture_summary">Quick actions when screen is off</string>
+
+</resources>
