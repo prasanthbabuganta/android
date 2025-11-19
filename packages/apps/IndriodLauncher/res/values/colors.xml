@@ -6,4 +6,8 @@
     <color name="workspace_background">#FF263238</color>
     <color name="text_primary">#FFFFFF</color>
     <color name="text_secondary">#B0BEC5</color>
+    <color name="launcher_background">#FF263238</color>
+    <color name="search_background">#DDFFFFFF</color>
+    <color name="text_hint">#80000000</color>
+    <color name="icon_tint">#80000000</color>
 </resources>

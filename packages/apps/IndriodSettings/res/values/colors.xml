@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="indriod_blue">#1976D2</color>
+    <color name="indriod_orange">#FF6F00</color>
+    <color name="background">#FF263238</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0BEC5</color>
+    <color name="category_text">#FF6F00</color>
+    <color name="divider">#40FFFFFF</color>
+</resources>

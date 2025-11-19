@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Wallpaper/image icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,30 L78,30 L78,78 L30,78 Z" />
+    <path
+        android:fillColor="@color/indriod_orange"
+        android:pathData="M36,36 L72,36 L72,72 L36,72 Z M42,42 L42,66 L66,66 L66,42 Z" />
+    <path
+        android:fillColor="@color/indriod_blue"
+        android:pathData="M50,48 C52.76,48 55,50.24 55,53 C55,55.76 52.76,58 50,58 C47.24,58 45,55.76 45,53 C45,50.24 47.24,48 50,48 Z" />
+</vector>

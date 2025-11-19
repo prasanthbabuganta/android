@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <!-- Indriod OS Logo -->
+  <defs>
+    <linearGradient id="blueGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1976D2;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0D47A1;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="orangeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF6F00;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E65100;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background Circle -->
+  <circle cx="512" cy="512" r="480" fill="url(#blueGradient)"/>
+
+  <!-- "I" Letter Design -->
+  <!-- Main vertical bar -->
+  <rect x="440" y="280" width="144" height="464" rx="20" fill="white"/>
+
+  <!-- Inner accent bar -->
+  <rect x="472" y="320" width="80" height="384" rx="10" fill="url(#orangeGradient)"/>
+
+  <!-- Top decorative element -->
+  <circle cx="512" cy="240" r="40" fill="url(#orangeGradient)"/>
+  <circle cx="512" cy="240" r="25" fill="white"/>
+
+  <!-- Bottom decorative element -->
+  <circle cx="512" cy="784" r="40" fill="url(#orangeGradient)"/>
+  <circle cx="512" cy="784" r="25" fill="white"/>
+
+  <!-- Accent circles for tech feel -->
+  <circle cx="320" cy="400" r="15" fill="white" opacity="0.3"/>
+  <circle cx="704" cy="400" r="15" fill="white" opacity="0.3"/>
+  <circle cx="320" cy="624" r="15" fill="white" opacity="0.3"/>
+  <circle cx="704" cy="624" r="15" fill="white" opacity="0.3"/>
+
+  <!-- Subtle ring accent -->
+  <circle cx="512" cy="512" r="450" fill="none" stroke="white" stroke-width="4" opacity="0.2"/>
+</svg>
