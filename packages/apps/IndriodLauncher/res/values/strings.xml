@@ -7,4 +7,5 @@
     <string name="settings_button">Settings</string>
     <string name="all_apps_button">All Apps</string>
     <string name="search_hint">Search apps, contacts...</string>
+    <string name="search_apps">Search apps...</string>
 </resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Indriod Browser</string>
+    <string name="enter_url">Enter URL...</string>
+    <string name="loading">Loading...</string>
+</resources>

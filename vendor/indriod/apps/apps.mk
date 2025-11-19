@@ -3,10 +3,10 @@
 PRODUCT_PACKAGES += \
     IndriodLauncher \
     IndriodSettings \
-    IndriodWallpapers
-
-# Optional apps
-# IndriodBrowser \
-# IndriodGallery \
-# IndriodMessaging \
-# IndriodDialer
+    IndriodWallpapers \
+    IndriodBrowser \
+    IndriodFiles \
+    IndriodGallery \
+    IndriodMessaging \
+    IndriodDialer \
+    IndriodCamera

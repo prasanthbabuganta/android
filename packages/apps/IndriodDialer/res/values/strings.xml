@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Indriod Dialer</string>
+    <string name="call">Call</string>
+    <string name="enter_number">Enter phone number</string>
+
+    <style name="DialButton">
+        <item name="android:layout_width">80dp</item>
+        <item name="android:layout_height">80dp</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:textSize">24sp</item>
+    </style>
+</resources>
